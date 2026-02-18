@@ -1,0 +1,23 @@
+#!/bin/bash
+### Job Name
+#PBS -N run_calibration_iterXXITERXX
+### Project code
+#PBS -A XXPRJNUMBERXX
+#PBS -l walltime=00:30:00
+#PBS -q develop
+###PBS -l job-priority=economy
+### Merge output and error files
+#PBS -j oe
+### Select 8 nodes with 36 CPUs each for a total of 72 MPI processes
+#PBS -l select=1:ncpus=4:mpiprocs=4:ompthreads=1
+### Send email on abort, begin and end
+#PBS -m abe
+
+##export TMPDIR=/glade/scratch/abolafia/test/tmp
+##mkdir -p $TMPDIR
+
+### Interrogate Environment
+###env | egrep "PBS|MPI|THREADS" | sort
+
+### Run the executable
+mpiexec ./hrldas.exe >& mod.log1

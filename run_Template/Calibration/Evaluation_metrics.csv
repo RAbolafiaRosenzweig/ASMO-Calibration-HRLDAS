@@ -1,0 +1,9 @@
+EvaluationMetric,Logic,Minimize
+SHbias,1,1
+SHcorrelation,1,-1
+LHbias,1,1
+LHcorrelation,1,-1
+SMLHcouplingBias,1,1
+SMLHcouplingCorrelation,1,-1
+NEEbias,0,1
+NEEcorrelation,0,-1

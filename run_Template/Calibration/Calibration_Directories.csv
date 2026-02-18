@@ -1,0 +1,15 @@
+Name,Path
+TemplateDir,/glade/work/abolafia/Newman_WPO/runs/ASMO_Calibration/run_Template/
+Sensitivity_rundir_Parent,/glade/work/abolafia/Newman_WPO/runs/ASMO_Calibration/Sensitivity/
+INIT_rundir_Parent,/glade/work/abolafia/Newman_WPO/runs/ASMO_Calibration/INIT/
+SAMPLES_rundir_Parent,/glade/work/abolafia/Newman_WPO/runs/ASMO_Calibration/Samples/
+PBS_run_FileName,modelrun.pbs
+Executable,hrldas.exe
+HRLDAS_SETUP_FILE,/glade/work/abolafia/Newman_WPO/Data/static/HRLDAS_setup_AmeriFlux.nc
+INDIR,/glade/campaign/ral/hap/abolafia/FLUXNET/AMF_forcing_from_Yifan/
+OUTDIR_INIT_sensitivity,/glade/derecho/scratch/abolafia/Newman_WPO/Outputs/Calibration_Runs/Sensitivity/
+OUTDIR_INIT_parent,/glade/derecho/scratch/abolafia/Newman_WPO/Outputs/Calibration_Runs/INIT/
+OUTDIR_NewSamples_parent,/glade/derecho/scratch/abolafia/Newman_WPO/Outputs/Calibration_Runs/NewSamples/
+Final_Outdir,/glade/derecho/scratch/abolafia/Newman_WPO/Outputs/Calibration_Runs/BestSimulation/
+RESTART_FILENAME,/glade/work/abolafia/Newman_WPO/runs/INIT/RESTART.2019010200_DOMAIN1
+ObsFile,/glade/work/abolafia/Newman_WPO/runs/ASMO_Calibration/run_Template/Calibration/Obs/Out_AMF_Data.nc
